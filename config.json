@@ -1,0 +1,72 @@
+{
+  "fields": [
+    {
+      "name": "recipient",
+      "type": "text",
+      "label": "Recipient Name",
+      "default": "Sruthi"
+    },
+    {
+      "name": "greetingText",
+      "type": "textarea",
+      "label": "Greeting",
+      "default": "Happy Birthday, Arjun! 🎉"
+    },
+    {
+      "name": "message",
+      "type": "textarea",
+      "label": "Message",
+      "default": "Wishing you a day filled with happiness and a year filled with joy."
+    },
+    {
+      "name": "textWish",
+      "type": "textarea",
+      "label": "Text Wish",
+      "default": "Happy Birthday, Arjun! 🎉 Wishing you all the best on your special day!"
+    },
+    {
+      "name": "gif",
+      "type": "image",
+      "label": "GIF",
+      "default": "1.gif"
+    },
+    {
+      "name": "memories",
+      "type": "image",
+      "label": "Memory Gallery",
+      "multiple": true,
+      "default": [
+        { "year": "2015", "text": "First trip together!", "image": "3.jpg" },
+        { "year": "2017", "text": "Graduation day!", "image": "4.jpg" },
+        { "year": "2020", "text": "Virtual birthday party!", "image": "5.jpg" }
+      ]
+    },
+    {
+      "name": "video",
+      "type": "video",
+      "label": "Video Message",
+      "default": "1.mp4"
+    },
+    {
+      "name": "music",
+      "type": "audio",
+      "label": "Background Music",
+      "default": "1.mp3"
+    }
+  ],
+  "theme": {
+    "primaryColor": "#FF6B6B",
+    "secondaryColor": "#4ECDC4",
+    "backgroundColor": "#F7F7F7",
+    "fontFamily": "Arial, sans-serif"
+  },
+  "animations": {
+    "enabled": true,
+    "type": "fade-in"
+  },
+  "effects": {
+    "confetti": true,
+    "balloons": true,
+    "cakeBlow": true
+  }
+} 
